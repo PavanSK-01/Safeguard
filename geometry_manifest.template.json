@@ -1,0 +1,43 @@
+{
+  "dataset_version": "0.0.0-unverified",
+  "status": "NOT_FOR_LIVE_ALERTS",
+  "crs": "EPSG:4326",
+  "coordinate_order": "longitude,latitude",
+  "features": [],
+  "sources": [
+    {
+      "publisher": "Stadt Krefeld",
+      "title": "Öffnung der Fußgängerzonen Krefeld-Mitte für den Radfahrverkehr (Ortsrecht 6.31)",
+      "url": "https://service.krefeld.de/system/files/2024-05/6.31-oeffnung_der_fussgaengerzonen_krefeld-mitte_fuer_den_radfahrverkehr.pdf",
+      "purpose": "Legal rule list and time windows"
+    },
+    {
+      "publisher": "Stadt Krefeld / KRZN",
+      "title": "Fahrradinformationen (Linien) Krefeld / WFS Stadtkarte",
+      "url": "https://geoservices.krzn.de/security-proxy/services/wfs_skre_stadtkarte",
+      "purpose": "Candidate pedestrian-zone geometry; generalized map geometry, not sufficient alone for safety geofencing"
+    }
+  ],
+  "expected_restricted_features": [
+    "Hochstraße — St.-Anton-Straße to Mittelstraße",
+    "Dionysiusplatz",
+    "Rheinstraße — Dionysiusplatz to Königstraße",
+    "Angerhausenstraße — Hochstraße to Mennoniten-Kirch-Straße",
+    "Mennoniten-Kirch-Straße — Angerhausenstraße to Rheinstraße",
+    "Mennoniten-Kirch-Straße — Marktstraße to Ev.-Kirch-Straße",
+    "Marktstraße — Königstraße to Breite Straße",
+    "Schwanenmarkt",
+    "Evertsstraße — Wiedenhofstraße to Schwanenmarkt",
+    "Neumarkt",
+    "Neusser Straße — Hansastraße to Südwall",
+    "Gladbacher Straße — Lewerentzstraße to Neusser Straße"
+  ],
+  "expected_always_allowed_features": [
+    "Von-der-Leyen-Platz",
+    "Luth.-Kirch-Straße — St.-Anton-Straße to Gartenstraße",
+    "Carl-Wilhelm-Straße — Klosterstraße to Luth.-Kirch-Straße",
+    "Hansastraße — Gladbacher Straße to Petersstraße",
+    "Mühlenstraße — Stephanstraße to Dreikönigenstraße",
+    "Anne-Frank-Platz access road"
+  ]
+}

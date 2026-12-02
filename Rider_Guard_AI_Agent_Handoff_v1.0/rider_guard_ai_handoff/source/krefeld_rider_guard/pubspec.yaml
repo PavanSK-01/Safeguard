@@ -1,0 +1,26 @@
+name: krefeld_rider_guard
+description: Cross-platform bicycle pedestrian-zone safety alerts for Krefeld delivery riders.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  geolocator: ^13.0.2
+  flutter_local_notifications: ^18.0.1
+  flutter_tts: ^4.2.0
+  vibration: ^2.0.1
+  shared_preferences: ^2.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/krefeld_zones.geojson

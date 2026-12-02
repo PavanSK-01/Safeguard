@@ -1,0 +1,45 @@
+name: krefeld_rider_guard
+description: Cross-platform bicycle pedestrian-zone safety alerts for Krefeld delivery riders.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  geolocator: ^13.0.2
+  flutter_local_notifications: ^18.0.1
+  flutter_tts: ^4.2.0
+  vibration: ^2.0.1
+  shared_preferences: ^2.3.3
+  # IANA timezone database. Required by PRD §4.4: all rule schedules must be
+  # evaluated in the region's timezone (Europe/Berlin), never the phone's
+  # arbitrary current timezone, and daylight-saving changes must be handled by
+  # a maintained timezone database.
+  timezone: ^0.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/krefeld_zones.geojson
+  # DM Sans is bundled locally (no runtime font downloads). Static instances
+  # were generated from the official variable font; the licence is kept in
+  # assets/fonts/OFL.txt.
+  fonts:
+    - family: DMSans
+      fonts:
+        - asset: assets/fonts/DMSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/DMSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/DMSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/DMSans-Bold.ttf
+          weight: 700
